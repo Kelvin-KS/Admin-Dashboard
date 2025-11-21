@@ -1,0 +1,238 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+}
+.sidebar{
+    background-color: #1992D4;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+.sidebar > .dashboard {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.sidebar > .dashboard > img{
+    height: 60px;
+}
+.sidebar > ul{
+    list-style: none;
+    padding: 0;
+}
+.sidebar > ul > li{
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    
+}
+.sidebar > ul > li > img{
+    height: 1.5em;
+}
+.sidebar > ul > li > a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.main-content{
+    display: grid;
+    grid-template-rows: 120px 4fr;
+}
+.heading{
+    background-color: white;
+    display: grid;
+    grid-template-rows: 50px 60px;
+    box-sizing: border-box;
+    padding: 0 2em;
+    height: 110px;
+}
+.head-upper{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+.searching{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.searching > label{
+    margin-top: 7px;
+}
+.searching > label > img{
+    height: 1.5em;
+}
+.searching > input{
+    border-radius: 1em;
+    width: 70%;
+    height: 25px;
+    border: none;
+    background-color: #E2E8F0;
+}
+.information{
+    display: flex;
+    margin-left: auto;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+}
+.information > img{
+    height: 1.2em;
+}
+.information > a > img{
+    height: 2.5em;
+    margin-top: 6px;
+    border-radius: 50%;
+}
+.information > p > a{
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: black;
+}
+.head-lower{
+    display: grid;
+    grid-template-columns: 2fr 1fr; 
+}
+.admin-name{
+    display: grid;
+    grid-template-columns: 90px 150px;
+}
+.admin-name > img{
+    height: 4.2em;
+    margin-top: -20px;
+    grid-row: 2/3;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+.admin-name > p{
+    padding: 0;
+    margin: 0;
+    grid-column: 2;
+    font-size: 13px;
+}
+.admin-name > h3{
+    margin: 0;
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.btn > button{
+    padding: 8px 24px;
+    border-radius: 1.2em;
+    border: none;
+    background-color: #1992D4;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+}
+.contents{
+    display: grid;
+    grid-template-columns: 80% 20%;
+    padding: 0 1.5em;
+    height: auto;
+    background-color: #E2E8F0;
+}
+.contents > .projects > p{
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-bottom: 0;
+    margin-top: 25px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: repeat(3, 33%);
+}
+.card{
+    background-color: white;
+    border-left: 8px solid rgba(64, 36, 223, 0.916);
+    border-radius: 1em;
+    padding: 1em 1.5em;
+    margin: 1em 2em;
+}
+.card > .card-head{
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.card > p{
+    font-size: 14px;
+    text-align: justify;
+}
+.card > .review {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+.card > .review > img{
+    height: 1.5em;
+}
+.sidebar-2{
+    display: flex;
+    flex-direction: column;
+}
+.sidebar-2-para-1{
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 0;
+    margin-top: 25px;
+}
+.site-maintenance{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 1em;
+    padding: 2em;
+    margin-top: 1em;
+}
+.maintain > h4{
+    margin: 0;
+}
+.maintain > p{
+    font-size: 12px;
+    padding-bottom: 1em;
+    border-bottom: 2px solid gray;
+    text-align: justify;
+}
+.sidebar-2-para-2{
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.trending{
+    background-color: white;
+    border-radius: 1em;
+    padding: 1em;
+    margin-top: 15px;
+}
+.trending-images{
+    height: 2.5em;
+    border-radius: 50%;
+}
+.tred{
+    display: grid;
+    grid-template-columns: 50px 100px;
+    grid-template-rows: 40px;
+    padding: 5px;
+    align-items: center;
+}
+.tred > div > h5{
+    margin: 0;
+}
+.tred > div > p{
+    margin: 0;
+    font-size: 10px;
+}
